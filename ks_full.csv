@@ -1,0 +1,9 @@
+﻿Segment,Target,SC_KS,XGB_KS,XBST_KS,XGB_overfit
+HUR+ZMS,30+,0.25,0.295,0.285,0.062
+ZMS_only,30+,0.192,0.196,0.199,0.112
+Neither,30+,0.163,0.148,0.159,0.015
+All,30+,0.169,0.238,0.227,0.032
+HUR+ZMS,before_first_close_30+,0.189,0.226,0.231,0.143
+ZMS_only,before_first_close_30+,0.187,0.207,0.223,0.165
+Neither,before_first_close_30+,0.126,0.128,,0.032
+All,before_first_close_30+,0.186,0.236,0.237,0.029

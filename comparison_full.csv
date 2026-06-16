@@ -1,0 +1,11 @@
+﻿Segment,Target,N,BadPct,SC,LGB,XGB,XBST,Best
+HUR+ZMS,30+,"28,192",10.9%,0.335,0.381,0.405,,XGB
+HUR_only,30+,-,-,-,-,-,-,-
+ZMS_only,30+,"11,886",17.2%,0.222,0.267,0.274,,XGB
+Neither,30+,"18,472",16.8%,0.198,0.166,0.186,,SC
+All,30+,"58,658",14.1%,0.209,0.329,0.324,,LGB
+HUR+ZMS,before_first_close_30+,"28,192",3.5%,0.255,0.281,0.298,,XGB
+HUR_only,before_first_close_30+,-,-,-,-,-,-,-
+ZMS_only,before_first_close_30+,"11,886",5.4%,0.2,0.237,0.264,,XGB
+Neither,before_first_close_30+,"18,472",6.6%,0.137,0.107,0.138,,XGB
+All,before_first_close_30+,"58,658",4.9%,0.244,0.298,0.31,,XGB
